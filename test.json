@@ -1,0 +1,62 @@
+{
+  "entities": [
+    {
+      "id": 1,
+      "name": "Entity_1",
+      "components": {
+        "Transform": {
+          "type": "Transform",
+          "x": 90,
+          "y": 206,
+          "rotation": 0,
+          "sx": 1,
+          "sy": 1
+        },
+        "Sprite": {
+          "type": "Sprite",
+          "shape": "rect",
+          "w": 60,
+          "h": 40,
+          "color": "#4CAF50"
+        },
+        "Physics": {
+          "type": "Physics",
+          "vx": 0,
+          "vy": 0,
+          "gravity": 0
+        }
+      }
+    },
+    {
+      "id": 1,
+      "name": "Entity_1 (copy)",
+      "components": {
+        "Transform": {
+          "type": "Transform",
+          "x": 238,
+          "y": 205,
+          "rotation": 0,
+          "sx": 1,
+          "sy": 1
+        },
+        "Sprite": {
+          "type": "Sprite",
+          "shape": "rect",
+          "w": 30,
+          "h": 40,
+          "color": "#2196F3"
+        },
+        "Physics": {
+          "type": "Physics",
+          "vx": 0,
+          "vy": 0,
+          "gravity": 0
+        },
+        "PlayerController": {
+          "type": "PlayerController",
+          "value": true
+        }
+      }
+    }
+  ]
+}
